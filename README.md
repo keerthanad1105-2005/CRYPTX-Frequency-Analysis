@@ -308,11 +308,6 @@ dist/CRYPTX.exe
 
 https://github.com/keerthanad1105-2005/CRYPTX-Frequency-Analysis
 
-📹 Demo Video
-
-A demonstration video can be added here:
-
-[Watch CRYPTX Demo](YOUR_DEMO_VIDEO_LINK)
 🧪 Test Cases
 Test Case	Input	Expected Result
 TC01	Valid ciphertext	Frequency table generated
