@@ -406,12 +406,3 @@ If you find this project useful for learning about classical cryptography and cr
 📜 License
 
 This project is intended for educational and academic purposes.
-
-<p align="center">
-◈ CRYPTX
-
-Frequency Analysis • Cryptanalysis • Cybersecurity
-
-Analyze → Compare → Attack → Assess
-
-</p> ```
